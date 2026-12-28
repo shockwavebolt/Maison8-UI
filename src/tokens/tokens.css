@@ -1,0 +1,61 @@
+/* 1. Primitives: raw values, never used directly in components */
+:root {
+  --green-00: #465949;
+  --green-01: #394739;
+  --green-09: #121713;
+  --resin-00: #fcfcf7;
+  --resin-01: #e6e1c5;
+  --resin-02: #dad3a9;
+  --olive-00: #595746;
+  --orange-00: #e8590c;
+  --white: #ffffff;
+}
+
+/* 2. Semantic tokens: the only values components use */
+@theme inline {
+  --color-*: initial; /* removes Tailwind's default colors */
+
+  --color-surface-page: var(--resin-00);
+  --color-surface-raised: var(--white);
+  --color-fg-primary: var(--green-00);
+  --color-fg-secondary: var(--green-00);
+  --color-fg-on-action: var(--white);
+  --color-fg-on-accent: var(--resin-00);
+  --color-fg-accent: var(--orange-00);
+  --color-action-bg: var(--green-09);
+  --color-action-highlight: var(--olive-00);
+  --color-accent: var(--orange-00);
+  --color-border-default: var(--green-00);
+  --color-border-divider: var(--green-00);
+  --color-focus-ring: var(--orange-00);
+
+  --font-*: initial;
+  --font-display: "Oi", serif;
+  --font-ui: "Anton SC", sans-serif;
+  --font-body: "Inter", sans-serif;
+
+  --text-*: initial;
+  --text-xs: 0.75rem; /* 12 */
+  --text-sm: 0.875rem; /* 14 */
+  --text-base: 1rem; /* 16 */
+  --text-lg: 1.125rem; /* 18 */
+  --text-xl: 1.25rem; /* 20 */
+  --text-2xl: 1.5rem; /* 24 */
+  --text-3xl: 2rem; /* 32 */
+  --text-4xl: 3rem; /* 48 */
+  --text-display: 4.75rem; /* 76 */
+
+  --radius-control: 4px;
+  --radius-surface: 8px;
+
+  --shadow-button: 2px 2px 7px rgb(0 0 0 / 0.25);
+
+  /* layout */
+  --breakpoint-*: initial;
+  --breakpoint-sm: 36rem; /* 576px */
+  --breakpoint-md: 48rem; /* 768px */
+  --breakpoint-lg: 62rem; /* 992px */
+  --breakpoint-xl: 90rem; /* 1440px */
+
+  --container-page: 90rem; /* 1440px */
+}
