@@ -8,9 +8,12 @@ type IconButtonProps = Omit<ComponentPropsWithoutRef<"button">, "children"> & {
   icon: IconComponent;
 };
 
-const base = "min-h-11 min-w-11 inline-flex items-center justify-center";
+const base =
+  "min-h-11 min-w-11 text-fg-primary inline-flex items-center justify-center";
+const pressed = "enabled:active:text-fg-accent";
 const focus =
   "focus-visible:outline-4 focus-visible:outline-focus-ring focus-visible:outline-offset-2";
+const disabled = "disabled:opacity-70 disabled:cursor-not-allowed";
 
 export function IconButton({
   icon: Icon,
@@ -21,7 +24,7 @@ export function IconButton({
 }: IconButtonProps) {
   return (
     <button
-      className={twMerge(base, focus, className)}
+      className={twMerge(base, focus, pressed, disabled, className)}
       type={type}
       aria-label={ariaLabel}
       {...rest}
